@@ -71,7 +71,7 @@ Chi phí cho một hệ thống đặt lịch tinh gọn thực tế rất thấ
 Nếu mới bắt đầu tách ra làm riêng hoặc lượng lịch hẹn hàng tháng ở mức vừa phải, bạn hoàn toàn có thể sử dụng phiên bản miễn phí trọn đời trước khi nghĩ đến việc nâng cấp. Dưới đây là cấu trúc chi phí công khai để bạn tự cân đối với quy mô công việc hiện tại:
 
 - **Gói Khởi đầu (0đ miễn phí trọn đời):** Phù hợp cho người mới hoặc làm bán thời gian. Gói này cho phép tối đa 25 lượt xác nhận lịch mỗi tháng. Đặc biệt, bạn được nhập miễn phí tối đa 15 gói cũ (mỗi gói tối đa 20 buổi) từ sổ tay hoặc file Excel vào hệ thống mà không bị tính vào hạn mức lượt tháng.
-- **Gói Chuyên gia Pro (79.000đ / 30 ngày hoặc 790.000đ / 365 ngày):** Chọn gói năm giúp bạn tiết kiệm trọn vẹn 2 tháng sử dụng, tương đương 158.000đ. Gói Pro mở khóa không giới hạn lượt đặt lịch hàng tháng, hỗ trợ đặt lịch cố định hàng loạt cho Thẻ Gói (tối đa 50 buổi mỗi gói), cho phép ẩn nhãn chân trang để tăng tính riêng tư thương hiệu, xuất dữ liệu CSV và hỗ trợ xuất hóa đơn điện tử VAT trong ngày tại trang quản lý thanh toán.
+- **Gói Chuyên gia Pro (79.000đ / 30 ngày hoặc 589.000đ / 365 ngày):** Chọn gói năm giúp bạn tiết kiệm trọn vẹn 2 tháng sử dụng, tương đương 158.000đ. Gói Pro mở khóa không giới hạn lượt đặt lịch hàng tháng, hỗ trợ đặt lịch cố định hàng loạt cho Thẻ Gói (tối đa 50 buổi mỗi gói), cho phép ẩn nhãn chân trang để tăng tính riêng tư thương hiệu, xuất dữ liệu CSV và hỗ trợ xuất hóa đơn điện tử VAT trong ngày tại trang quản lý thanh toán.
 
 Mức chi phí chưa tới ba nghìn đồng mỗi ngày cho gói Pro giúp bạn giải phóng hoàn toàn đầu óc khỏi việc ghi chép thủ công. Thời gian tiết kiệm được dùng để phục vụ khách hàng tốt hơn hoặc nhận thêm ca mới.
 
