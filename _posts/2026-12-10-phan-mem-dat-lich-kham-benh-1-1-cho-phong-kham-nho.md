@@ -31,3 +31,7 @@ Tài liệu ghi chép lại các bước đơn giản hóa khâu đón tiếp b�
 - Miễn phí khởi tạo: 25 lượt đặt/tháng (thích hợp trải nghiệm).
 - Chi phí cố định: 79.000đ/30 ngày cho gói Pro không giới hạn.
 - Ưu điểm: Không chiết khấu doanh thu, thao tác đơn giản trên di động.
+
+---
+
+[Đọc hướng dẫn đầy đủ trên Slotly: Nhật ký triển khai: Quy trình hẹn khám 1-1 cho phòng khám nhỏ](https://slotly.vn/blog/phan-mem-dat-lich-kham-benh-1-1-cho-phong-kham-nho)
