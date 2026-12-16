@@ -39,3 +39,7 @@ tags: ["van-hanh-1-1"]
 
 ---
 *Ghi chú:* Để áp dụng ngay quy trình trên mà không tốn chi phí hạ tầng, bạn có thể tạo trang hẹn qua [Slotly](https://slotly.vn) (Miễn phí 25 lượt/tháng, gói nâng cấp Pro chỉ 79.000đ/30 ngày, không thu phí hoa hồng).
+
+---
+
+[Đọc hướng dẫn đầy đủ trên Slotly: Nhật ký triển khai: Tinh gọn quy trình nhận hẹn cho tiệm dịch vụ nhỏ](https://slotly.vn/blog/nganh-booking-tai-viet-nam-thay-doi-2027)
