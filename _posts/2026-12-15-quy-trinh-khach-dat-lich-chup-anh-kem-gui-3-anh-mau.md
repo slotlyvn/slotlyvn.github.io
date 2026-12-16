@@ -37,3 +37,7 @@ Thay vì chốt tay qua Zalo khiến ảnh mẫu bị trôi giữa hàng trăm d
 ---
 
 Bạn có thể triển khai quy trình này trên Slotly (gói Free 0đ tối đa 25 lượt/tháng, gói Pro 79.000đ/30 ngày hoặc 589.000đ/365 ngày). Xem hướng dẫn chi tiết tại: https://slotly.vn/blog/quy-trinh-khach-dat-lich-chup-anh-kem-gui-3-anh-mau.
+
+---
+
+[Đọc hướng dẫn đầy đủ trên Slotly: Checklist 4 bước thiết lập luồng đặt lịch chụp ảnh kèm 3 ảnh mẫu và thu cọc VietQR](https://slotly.vn/blog/quy-trinh-khach-dat-lich-chup-anh-kem-gui-3-anh-mau)
