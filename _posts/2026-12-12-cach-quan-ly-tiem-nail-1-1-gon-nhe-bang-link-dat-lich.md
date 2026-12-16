@@ -37,3 +37,7 @@ Tài liệu này tổng hợp quy trình 4 bước giúp thợ nail làm việc 
 - [ ] Dán link đặt lịch vào phần giới thiệu (Bio) trên TikTok và Instagram.
 - [ ] Cài đặt tin nhắn trả lời nhanh trên Zalo: gửi thẳng link để khách tự chọn giờ trống.
 - [ ] Cập nhật link vào hồ sơ Google Maps để khách tìm đường tới tiệm có thể đặt lịch ngay.
+
+---
+
+[Đọc hướng dẫn đầy đủ trên Slotly: Checklist 4 bước chuyển tiệm nail 1-1 sang link đặt lịch trong tuần này](https://slotly.vn/blog/cach-quan-ly-tiem-nail-1-1-gon-nhe-bang-link-dat-lich)
